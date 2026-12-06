@@ -1,0 +1,575 @@
+Package: com.chaos.bootsplash
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.bootsplash_1.0-1+debug_iphoneos-arm.deb
+Size: 7756
+MD5sum: 5afdbedb5a8d2b2d0f5e10b987e052b5
+SHA1: 632eb37a3d58fd8735ba54552fd74e7483f95c04
+SHA256: 077e42a9c39998cc204ceb69dcfd327fc71019a50b9cadc89c0c6cbd92fb27f2
+Section: Tweaks
+Description: Plays a custom animated splash over SpringBoard's launch using frames from /Library/BootLogos.
+Author: Chaos
+Name: ChaosBootSplash
+
+Package: com.chaos.bootsplash
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.bootsplash_1.1-1+debug_iphoneos-arm.deb
+Size: 7754
+MD5sum: c614ca560ee3f41af808b0d9d1dbd040
+SHA1: 6adfb218de249c56bcd798231df76e2c6f38ab1d
+SHA256: b4cd9a41373db9c399cb4f28c857c2e6b9c07f0849feebc1788875eeb34e3e35
+Section: Tweaks
+Description: Plays a custom animated splash over SpringBoard's launch using frames from /Library/BootLogos.
+Author: Chaos
+Name: ChaosBootSplash
+
+Package: com.chaos.glass
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.glass_1.0-1+debug_iphoneos-arm.deb
+Size: 9522
+MD5sum: 75eb68a302ef17aadb6247b1add4e1f4
+SHA1: e67f39e9475cf82957297be5e161769431b9d0f5
+SHA256: 8a978ccb6f03e7ac0c15d8556f725be5ab5fbea4576c5452ab1984f7d73fa0eb
+Section: Tweaks
+Description: System-wide liquid glass styling: a frosted/gloss overlay on the Dock and Folders, a glass tint across the whole status bar, and a floating glass clock/battery widget.
+Author: Chaos
+Name: ChaosGlass
+
+Package: com.chaos.glass
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 64
+Depends: mobilesubstrate
+Filename: debs/com.chaos.glass_1.1-1+debug_iphoneos-arm.deb
+Size: 10270
+MD5sum: 4cb6bd7f2de1e1df3d259ea8d5f8a0f5
+SHA1: db48f4fa574d9874cae6e6853607f4a88b807a00
+SHA256: 209d312b01d66a493a6ff50154d1bcf1c381269106efd008e2e347d7e6522d63
+Section: Tweaks
+Description: System-wide liquid glass styling: frosted/gloss overlay on the Dock, Folders, app icons, and SpringBoard buttons; a non-interactive glass tint behind the lock screen content; a glass tint across the whole status bar; and a floating glass clock/battery widget.
+Author: Chaos
+Name: ChaosGlass
+
+Package: com.chaos.glass
+Version: 1.2-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.glass_1.2-1+debug_iphoneos-arm.deb
+Size: 8434
+MD5sum: f2e0403eeec3069a39341ac3e7f71ae6
+SHA1: a678200903d69c0a859c971a0a34598f9cbbb406
+SHA256: e343cc2518478148c215217b0cccd80fc73af3bd3751e4d12dbf4072f24dcf6c
+Section: Tweaks
+Description: System-wide liquid glass styling: frosted/gloss overlay on the Dock, Folders, app icons, and SpringBoard buttons; a non-interactive glass tint behind the lock screen content; and a glass tint across the whole status bar. (The floating clock/battery bubble was removed -- it was covering content.)
+Author: Chaos
+Name: ChaosGlass
+
+Package: com.chaos.iamrich
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 152
+Filename: debs/com.chaos.iamrich_1.0-1+debug_iphoneos-arm.deb
+Size: 62710
+MD5sum: f2f9f0eb3385d95cbbad9243c0b7a1d5
+SHA1: 634670646a03c9b3b80e233184e5dac21438c4de
+SHA256: 75ddcf6a05fbe47d02f9fa75a1558ac7f2a3706f38941880ed27e91d89bafbec
+Section: Tweaks
+Description: Test app for the Chaos repo. Opens to a single screen that says "I Am Rich."
+Author: Chaos
+Name: I Am Rich
+
+Package: com.chaos.iamrich
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 344
+Filename: debs/com.chaos.iamrich_1.1-1+debug_iphoneos-arm.deb
+Size: 228998
+MD5sum: d639cd12bec26a32994727d2c6a2f188
+SHA1: 929b3355548c46efbcc878db99397a6ce94ac599
+SHA256: 5e553229f0eadb9f74222b93452eb493ea4ac11621f7ebacbba00e283aa7d21f
+Section: Tweaks
+Description: Opens to "I Am Rich" with a small device test kit: play a test video, toggle the flashlight, vibrate, and a screen color test.
+Author: Chaos
+Name: I Am Rich
+
+Package: com.chaos.iamrich
+Version: 1.2-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 348
+Filename: debs/com.chaos.iamrich_1.2-1+debug_iphoneos-arm.deb
+Size: 231318
+MD5sum: 91abf1b6bf4cef6516f7b57a9fab5c32
+SHA1: e657718fac545e81648feacf0b55c5fe15418d06
+SHA256: e195b62fe993c84f6096766c82190c7f7d5b5a09faaed1e70c1579f30403f08e
+Section: Tweaks
+Description: Opens to "I Am Rich" with a small device test kit: play a test video, toggle the flashlight, vibrate, a screen color test, a CPU speed test, and battery info.
+Author: Chaos
+Name: I Am Rich
+
+Package: com.chaos.iamrich
+Version: 1.3-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 372
+Filename: debs/com.chaos.iamrich_1.3-1+debug_iphoneos-arm.deb
+Size: 240346
+MD5sum: 80390f28b8a4eae1f8908695fd196cfa
+SHA1: dbbe970e401d41128fed39fb672171246802b350
+SHA256: 81672e400470edd8ec2a86a16a93a4f1105515abbe0dc7036529d9a987f8abd5
+Section: Tweaks
+Description: "I Am Rich" device test kit: video playback, flashlight, vibration, screen color test, CPU speed test, battery info, multi-touch test, accelerometer, microphone level, device info, and network info.
+Author: Chaos
+Name: I Am Rich
+
+Package: com.chaos.iamrich
+Version: 1.4-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 376
+Filename: debs/com.chaos.iamrich_1.4-1+debug_iphoneos-arm.deb
+Size: 242994
+MD5sum: 21dfef5d49a4af27c78efb0cf32d9032
+SHA1: 7574eb86ebdc5969b15baf4ff65607d0bcf2c067
+SHA256: 4a32632a39a0b2a4d6879c2b84035aeeb994b0dbafa9e6372f3506bcbfe8b42c
+Section: Tweaks
+Description: "I Am Rich" device test kit: video playback, flashlight, vibration, screen color test, CPU speed test, battery info, multi-touch test, accelerometer, microphone level, device info, network info, and a funny-voice text-to-speech toy.
+Author: Chaos
+Name: I Am Rich
+
+Package: com.chaos.iamrich
+Version: 1.5-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 400
+Filename: debs/com.chaos.iamrich_1.5-1+debug_iphoneos-arm.deb
+Size: 246948
+MD5sum: 5ffa327c716c75f3f4292bf528313484
+SHA1: 12782af5d01132eee57f801dd0caafc41d1883f3
+SHA256: 7f5c95c8b9e57bc1d645812597db57c07b3ddd86367da020edf04aa3cce4cc6f
+Section: Tweaks
+Description: "I Am Rich" device test kit, now with a Talking Tom style record-and-playback toy (Chipmunk/Alien/Giant/Zombie voices) alongside the text-to-speech funny voice and the rest of the device tests.
+Author: Chaos
+Name: I Am Rich
+
+Package: com.chaos.iamrich
+Version: 1.6-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 400
+Depends: com.chaos.island
+Filename: debs/com.chaos.iamrich_1.6-1+debug_iphoneos-arm.deb
+Size: 249422
+MD5sum: 724a27342bd94a0bc18dca999f5373aa
+SHA1: 31d09f56ad417c33ed0107b6972841ee5d80733e
+SHA256: 2fd5e619317c4736e274b8ffa4b17a98a5c8b475955afe66dd25cb39b97b7d32
+Section: Tweaks
+Description: "I Am Rich" device test kit, now with a Notification Test that pushes a test message into the ChaosIsland dynamic island, plus Talking Tom, funny voice, and the rest of the device tests.
+Author: Chaos
+Name: I Am Rich
+
+Package: com.chaos.icons26
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 52
+Depends: mobilesubstrate
+Filename: debs/com.chaos.icons26_1.0-1+debug_iphoneos-arm.deb
+Size: 3710
+MD5sum: 354ebb01bec97e54bb6c2fb85bffcf6b
+SHA1: 3164e38d4541d4667bff466d4e6b8742a1165290
+SHA256: 8efdfc53943b5d3d0ae1ec46c06a93f3ca7c553d771e6dbfbc188c3b93c399d1
+Section: Tweaks
+Description: Swaps in a custom icon for any app whose PNG you drop into /Library/ChaosIcons26/<bundle-id>.png. Apps without a matching file keep their normal icon untouched.
+Author: Chaos
+Name: ChaosIcons26
+
+Package: com.chaos.icons26
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 104
+Depends: mobilesubstrate
+Filename: debs/com.chaos.icons26_1.1-1+debug_iphoneos-arm.deb
+Size: 31006
+MD5sum: a6a83200ed7963ad72b5f50a17c2ff52
+SHA1: 3de16c96fc496488c2497f23bde9672a2b6bdc0d
+SHA256: 068de27e1e48a5b56d67959a6789fd4b6232c375c30486723e5f7bc0a4d763ed
+Section: Tweaks
+Description: Ships original "Liquid Glass" style icons (Phone, Messages, Safari, Mail, Camera, Photos, Music, Settings, App Store, Maps, Calendar, Notes, Clock) and swaps in a custom icon for any other app whose PNG you drop into /Library/ChaosIcons26/<bundle-id>.png.
+Author: Chaos
+Name: ChaosIcons26
+
+Package: com.chaos.intelligenceapp
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 92
+Filename: debs/com.chaos.intelligenceapp_1.0-1+debug_iphoneos-arm.deb
+Size: 18356
+MD5sum: 66a7f4b0d3a0d4a7c1fc012cb8c0e4f0
+SHA1: ee287567450c632481f699da3d2008e9ab287c46
+SHA256: a2a0a23e7d060df8a07fe423b872be4456a6fefbee0a239ba24199e9e7648871
+Section: Utilities
+Description: A standalone app version of Chaos Intelligence. Tap the app icon, tap Ask AI, and talk -- rainbow border, local speech-to-text, a local AI model, and a spoken reply.
+Author: Chaos
+Name: Chaos AI
+
+Package: com.chaos.island
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.island_1.0-1+debug_iphoneos-arm.deb
+Size: 7854
+MD5sum: a015711f851f43b46355d3e744bf4892
+SHA1: 1f176d7d6bdb05118ffb5ac6a6658505a3622399
+SHA256: 3050ac16e24993b6a4c8e11efc2e144b27f46e488e6aa5d2992526450e3a2bec
+Section: Tweaks
+Description: A fake Dynamic Island pill fixed to the top of the screen. Tap it to pop open and show the time.
+Author: Chaos
+Name: ChaosIsland
+
+Package: com.chaos.island
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.island_1.1-1+debug_iphoneos-arm.deb
+Size: 9092
+MD5sum: d572172d765dabd47ab0e756a0421a7a
+SHA1: ec5ceeecd813ee1c529f073a29334258758d1939
+SHA256: fc2a9f214b853231f074dd48f2c26094de0b1ec9f85e84fad5e700f5637057aa
+Section: Tweaks
+Description: A fake Dynamic Island pill fixed to the top of the screen. Tap it to pop open and show the time, or receive a test notification from the "I Am Rich" app and have it pop open and show the message.
+Author: Chaos
+Name: ChaosIsland
+
+Package: com.chaos.island
+Version: 1.2-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.island_1.2-1+debug_iphoneos-arm.deb
+Size: 9124
+MD5sum: 8a77f13ffb90662b70715673ac8062b7
+SHA1: a8dfa5668ebe525fbeada7e73395c5ee39a0a611
+SHA256: 29a74b00e5c8bffb44aa1138fdf6633b9fa9aeb9f7984a347be93459a92998fa
+Section: Tweaks
+Description: A fake Dynamic Island pill flush against the very top edge of the screen, covering the real status bar clock. Tap it to pop open and show the time, or receive a test notification from the "I Am Rich" app and have it pop open and show the message.
+Author: Chaos
+Name: ChaosIsland
+
+Package: com.chaos.island
+Version: 1.3-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.chaos.island_1.3-1+debug_iphoneos-arm.deb
+Size: 10944
+MD5sum: ff94b8cbb7ea36eed2f6a2a570bcdd3b
+SHA1: d9a361cfa9a352785fcbd516d0b8b7c9765e2176
+SHA256: f249321e233dc257fbd2e4e6563fc67d6d30621b2c737849fdad7392d0ddcc7f
+Section: Tweaks
+Description: A fake Dynamic Island pill flush against the very top edge of the screen, covering the real status bar clock, now with a translucent frosted "liquid glass" look (blur, dark tint, gloss highlight, hairline edge). Tap it to pop open and show the time, or receive a test notification from the "I Am Rich" app and have it pop open and show the message.
+Author: Chaos
+Name: ChaosIsland
+
+Package: com.chaos.novaos
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 1416
+Filename: debs/com.chaos.novaos_1.0-1+debug_iphoneos-arm.deb
+Size: 579462
+MD5sum: 97029bbeb9b9ac4cf9b999f7ddf7b218
+SHA1: 4194104a4f909024dc07a92732679f1e36479381
+SHA256: 2c28cd68d475e11d062422b3f0ea22dfff8b797d6261749aa34e9e1b25652e42
+Section: Utilities
+Description: A fake desktop OS simulator with a trackpad-style cursor, install sequence, and apps.
+Author: Chaos
+Name: NovaOS
+
+Package: com.chaos.novaos
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 1456
+Filename: debs/com.chaos.novaos_1.1-1+debug_iphoneos-arm.deb
+Size: 589036
+MD5sum: 8285128eab917e2d6f0b8d3fe5168839
+SHA1: 858e3143b64e860114d838ad35f5eece523b785f
+SHA256: 5195d5cbd0f893ae25428607ca00f13e727178106c6fbce5b95c80053e559339
+Section: Utilities
+Description: A fake desktop OS simulator with a trackpad-style cursor, install sequence, and apps.
+Author: Chaos
+Name: NovaOS
+
+Package: com.chaos.novaos
+Version: 1.2-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 1636
+Filename: debs/com.chaos.novaos_1.2-1+debug_iphoneos-arm.deb
+Size: 741590
+MD5sum: 1232c7962a557f096ba9ee8356a8c1c9
+SHA1: 5e7a80abf674d9c766e55885ff0a164ddf0ecd82
+SHA256: 2bf4b45eacea24502b2ffb8fb126bd73a9cc46c1907a68b353c103870a9b5cd2
+Section: Utilities
+Description: A fake desktop OS simulator with a trackpad-style cursor, install sequence, and apps.
+Author: Chaos
+Name: NovaOS
+
+Package: com.chaos.retrobrowser
+Version: 0.0.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 64
+Filename: debs/com.chaos.retrobrowser_0.0.1-1+debug_iphoneos-arm.deb
+Size: 8692
+MD5sum: 93fb09e3d116f7cfcf9cda9690359df9
+SHA1: 23411635f85699388b947758866ef5416adf3093
+SHA256: ae5b8ca408acd27c983d11e7a8f56ed447c1489192eaa7925119326d19a49cdd
+Section: Utilities
+Description: An awesome application!
+Author: Chaos
+Name: RetroBrowser
+
+Package: com.chaos.retrobrowser
+Version: 0.0.2-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 64
+Filename: debs/com.chaos.retrobrowser_0.0.2-1+debug_iphoneos-arm.deb
+Size: 8696
+MD5sum: 005bbedf51816a755e4852be7d72e444
+SHA1: ac47badb893421054452cd093a780949c0f283e5
+SHA256: 9b4618dcfa4eff337a69848e82ca43d0655ac2a0b7524b582dfea8211216390b
+Section: Utilities
+Description: Simplified proxy browser for modern web pages on old iOS.
+Author: Chaos
+Name: RetroBrowser
+
+Package: com.chaos.retrobrowser
+Version: 0.0.3-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 64
+Filename: debs/com.chaos.retrobrowser_0.0.3-1+debug_iphoneos-arm.deb
+Size: 8676
+MD5sum: 0dad00a05156bff6bb490f220fe432d5
+SHA1: 4998034309eec4d44d3b4072d1768b52c2feb51b
+SHA256: dfc61d8097c6b08d98680b0c97dc0c57637b27e1739d77266072619cbe84871d
+Section: Utilities
+Description: Simplified proxy browser for modern web pages on old iOS.
+Author: Chaos
+Name: RetroBrowser
+
+Package: com.chaos.retrobrowser
+Version: 0.0.4-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 232
+Filename: debs/com.chaos.retrobrowser_0.0.4-1+debug_iphoneos-arm.deb
+Size: 131050
+MD5sum: 3c4f3f50d591f8956e2a272051995839
+SHA1: f4f66126c5aae031e04e7d366950be50f12f4b6c
+SHA256: c474760c88eea9ce7ed4c5c5ece8b95e5623920dc9d3c2bbab3f8ea5618a5de1
+Section: Utilities
+Description: Simplified proxy browser for modern web pages on old iOS.
+Author: Chaos
+Name: RetroBrowser
+
+Package: com.chaos.store
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 164
+Filename: debs/com.chaos.store_1.0-1+debug_iphoneos-arm.deb
+Size: 63090
+MD5sum: f49276eb280d81081b035b47ae5caa42
+SHA1: 9efdc231ffed30d09506e5267fe8a684585f8f60
+SHA256: 1f44e1056ce696fe61d9ae8737d1249992c7b51f63969137b273039ce3311296
+Section: Utilities
+Description: A browsable catalog of everything in the Chaos repo. Tap an app to open it in Cydia and install it.
+Author: Chaos
+Name: Chaos Store
+
+Package: com.chaos.store
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 164
+Filename: debs/com.chaos.store_1.1-1+debug_iphoneos-arm.deb
+Size: 63484
+MD5sum: ca7a53f707a596195f5a2bef43185079
+SHA1: 75741382f080a7128200360a4d10786d8ba5971c
+SHA256: 67b37191b6bf0eddbbf8bb128e088760d77fa9953614f494262103597282cd2c
+Section: Utilities
+Description: A browsable catalog of everything in the Chaos repo. Tap an app to open it in Cydia and install it.
+Author: Chaos
+Name: Chaos Store
+
+Package: com.chaos.tweak
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 56
+Depends: mobilesubstrate
+Filename: debs/com.chaos.tweak_1.0-1+debug_iphoneos-arm.deb
+Size: 6506
+MD5sum: 9a539eb384d66f79eef72817f5822e87
+SHA1: 2468728f65ead1a9ca760a647cf9677636eb18d2
+SHA256: 4ea1cf9e8bd6ba59f499de75bce45e83d5c473ef65be9abbc6726893f920ef12
+Section: Tweaks
+Description: Prank toggle: hijacks search or blanks pages in Safari.
+Author: Chaos
+Name: ChaosTweak
+
+Package: com.chaos.tweak
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 56
+Depends: mobilesubstrate
+Filename: debs/com.chaos.tweak_1.1-1+debug_iphoneos-arm.deb
+Size: 6544
+MD5sum: 21f9b4a58b8bd7dd908961c8a47830bd
+SHA1: c604e0b6f5617a3fcfa36be97e2fa103491f3086
+SHA256: bb0e909fb7aae393d3044281bd40fc76b802d743779c787186144059aee61349
+Section: Tweaks
+Description: Prank toggle: hijacks search or blanks pages in Safari.
+Author: Chaos
+Name: ChaosTweak
+
+Package: com.chaos.virus4
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 160
+Depends: com.chaos.virus4tweak
+Filename: debs/com.chaos.virus4_1.0-1+debug_iphoneos-arm.deb
+Size: 71084
+MD5sum: 88ca4f2bc6f90445e6ad0f006408997e
+SHA1: 7c8622cc7dc000755c4d25c877e7679ad45dfa1c
+SHA256: f7e51e8e93676a4b592a6b6c7de6f767ac22d232118a201d3a9d62df9af2011b
+Section: Tweaks
+Description: Totally harmless prank. Tap to "infect" your screen with glitch lines until you tap 5 times (or press Home 5 times) to clear it.
+Author: Chaos
+Name: Virus4
+
+Package: com.chaos.virus4tweak
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 64
+Depends: mobilesubstrate
+Filename: debs/com.chaos.virus4tweak_1.0-1+debug_iphoneos-arm.deb
+Size: 8340
+MD5sum: f63039dcfffa50e6327a2b9432ee80c5
+SHA1: 781a5920a4fbc727e7402928fbd5bd3b2ab2f91d
+SHA256: 0903d12f8986248af6121a57cd8fe9948888799ed991e70f1cd8ed0008e05fae
+Section: Tweaks
+Description: SpringBoard half of the Virus4 prank -- draws the glitch overlay and listens for the trigger app.
+Author: Chaos
+Name: Virus4Tweak
+
+Package: com.chaos.virus4tweak
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 84
+Depends: mobilesubstrate
+Filename: debs/com.chaos.virus4tweak_1.1-1+debug_iphoneos-arm.deb
+Size: 14198
+MD5sum: d6a64fdd09841d47ffeadb5ea7ddc39c
+SHA1: 7eaf7e6a6de463ac6c8962515bce4d983933c67b
+SHA256: f14386dec8f297086f037c5158ee616f22669b0ef8c749d578be999ec3e6ad1c
+Section: Tweaks
+Description: SpringBoard half of the Virus4 prank -- draws the glitch overlay and listens for the trigger app.
+Author: Chaos
+Name: Virus4Tweak
+
+Package: com.chaos.virus4tweak
+Version: 1.2-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 100
+Depends: mobilesubstrate
+Filename: debs/com.chaos.virus4tweak_1.2-1+debug_iphoneos-arm.deb
+Size: 24310
+MD5sum: 5a35e13c8eb049660eff6e88b66211e0
+SHA1: cb9de37935071c65012409bc12658a8ee5eec624
+SHA256: 9f1ac93a972c25e439f506abd7bc205e3e738d5de371c39ee76c38965efa4d08
+Section: Tweaks
+Description: SpringBoard half of the Virus4 prank -- draws the glitch overlay and listens for the trigger app.
+Author: Chaos
+Name: Virus4Tweak
+
+Package: com.chaos.virus4tweak
+Version: 1.3-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 2340
+Depends: mobilesubstrate
+Filename: debs/com.chaos.virus4tweak_1.3-1+debug_iphoneos-arm.deb
+Size: 1692366
+MD5sum: 76bdc29ffe37042dbdb7381badbe80b7
+SHA1: 0de8295a777d506c906484396775ed9303d32091
+SHA256: e7cb31b18649e38b50e293dcd8db2ed02fdb88fcd48f441303f73fb34c5f1875
+Section: Tweaks
+Description: SpringBoard half of the Virus4 prank -- draws the glitch overlay and listens for the trigger app.
+Author: Chaos
+Name: Virus4Tweak
+
+Package: com.chaos.virus4tweak
+Version: 1.4-1+debug
+Architecture: iphoneos-arm
+Maintainer: Chaos
+Installed-Size: 18916
+Depends: mobilesubstrate
+Filename: debs/com.chaos.virus4tweak_1.4-1+debug_iphoneos-arm.deb
+Size: 15333784
+MD5sum: 36dd30f8c2073478665a20f1726646bd
+SHA1: 61238171a7dd947f2507a89ae0af4e5917e45881
+SHA256: 6c416baa1d715514967c5a3c799bfbb8cd623b1c46da6e8a48fed7c5b0b3a631
+Section: Tweaks
+Description: SpringBoard half of the Virus4 prank -- draws the glitch overlay and listens for the trigger app.
+Author: Chaos
+Name: Virus4Tweak
+
+Package: com.coolbooter.coolbooter
+Version: 1.6-release
+Architecture: iphoneos-arm
+Maintainer: CoolBooter <coolbooterios@gmail.com>
+Depends: xpwn, zip, unzip, ldid, diskdev-cmds, firmware (>= 7.0)
+Filename: debs/com.coolbooter.coolbooter-1.6-release.deb
+Size: 33805256
+MD5sum: a9a390a10541ccaf617a901118554ec9
+SHA1: c713f8ac4e1ffd266f6d8bdd3c41f7bea8a22b3f
+SHA256: a1cc1907e4c0a62325ddf0654796dcaa3623ea57db0c9456125c9e0744caa1c3
+Section: System
+Description: CoolBooter is an all-in-one dual booting utility for jailbroken 32 bit iOS devices.
+Author: CoolBooter <coolbooterios@gmail.com>
+Name: CoolBooter
+
